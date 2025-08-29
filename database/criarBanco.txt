@@ -1,0 +1,8 @@
+# Entre na pasta backend/database
+cd path/to/Cadastro_Produtos-main/backend/database
+
+# Cria o arquivo SQLite
+sqlite3 produtos.sqlite "VACUUM;"
+
+# Informa que o banco está pronto
+echo "Banco produtos.sqlite criado com sucesso!"

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cadastro de Produtos</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Cadastro de Produtos</h1>
+    <img src="./image0.jpeg" alt="">
+
+    <form id="produto-form">
+      <input type="text" id="nome" placeholder="Produto" required>
+      <input type="number" id="preco" placeholder="Preço" step="0.01" required>
+      <input type="number" id="quantidade" placeholder="Quantidade" required>
+      <input type="date" id="data" required>
+      <button type="submit">Adicionar Produto</button>
+    </form>
+
+    <h3>Resumo de Estoque</h3>
+    <div id="resumo-estoque">Total em Estoque: 0</div>
+
+    <table id="tabela-produtos">
+      <thead>
+        <tr>
+          <th>Produto</th>
+          <th>Preço</th>
+          <th>Quantidade</th>
+          <th>Data</th>
+          <th>Ações</th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
